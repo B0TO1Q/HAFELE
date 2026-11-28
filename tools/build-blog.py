@@ -289,6 +289,7 @@ def head(title, desc, url, img, extra=''):
 <link rel="stylesheet" href="/styles.css?v={VER}">
 <link rel="icon" type="image/png" href="/assets/logo/favicon.png">
 <meta name="theme-color" content="#1D3326">
+<script src="/analytics.js?v=1" defer></script>
 {extra}</head>
 <body>
 
@@ -354,7 +355,7 @@ def foot(svc):
     </div>
     <div class="footer-base">
       <span>© 2026 Hafele Landscaping &amp; Snow Removal LLC</span>
-      <span><a href="/service-areas/">Service Areas</a> · <a href="/blog/">Blog</a> · Licensed &amp; Insured · BBB Accredited</span>
+      <span><a href="/service-areas/">Service Areas</a> · <a href="/blog/">Blog</a> · <a href="/privacy.html">Privacy</a> · Licensed &amp; Insured · BBB Accredited</span>
     </div>
   </div>
 </footer>

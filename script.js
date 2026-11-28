@@ -246,6 +246,7 @@
       if (st.step === 2) {
         st.step = 3;
         render();
+        if (window.hafTrack) window.hafTrack('estimate_request', {service: svc() ? svc().label : '', season: st.season || ''});
         window.location.href = 'sms:' + PHONE + '?&body=' + encodeURIComponent(messageBody());
       } else {
         st.step += 1;
