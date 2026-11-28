@@ -238,7 +238,7 @@
     var b = e.target.closest('button');
     if (!b || !root.contains(b)) return;
     if (b.dataset.season) { if (b.dataset.season !== st.season) { st.season = b.dataset.season; st.svc = st.season === 'care' ? 'care' : null; st.freq = null; } document.documentElement.setAttribute('data-tone', st.season); render(); var t = root.querySelector('.season-tab[aria-selected="true"]'); if (t) t.focus(); return; }
-    if (b.dataset.svc) { st.svc = b.dataset.svc; st.freq = null; render(); return; }
+    if (b.dataset.svc) { if (!st.svc && window.hafTrack) window.hafTrack('estimate_start', {service: b.dataset.svc, season: st.season || ''}); st.svc = b.dataset.svc; st.freq = null; render(); return; }
     if (b.dataset.freq) { st.freq = b.dataset.freq; render(); return; }
     var act = b.dataset.act;
     if (act === 'back') { st.step = Math.max(1, st.step - 1); render(); }
@@ -251,6 +251,7 @@
       } else {
         st.step += 1;
         render();
+        if (st.step === 2 && window.hafTrack) window.hafTrack('estimate_details', {service: svc() ? svc().label : '', season: st.season || ''});
       }
     }
     if (act === 'reset') {

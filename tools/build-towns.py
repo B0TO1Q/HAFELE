@@ -138,7 +138,7 @@ def head(title, desc, url, ld, current='areas'):
 <link rel="stylesheet" href="/styles.css?v={VER}">
 <link rel="icon" type="image/png" href="/assets/logo/favicon.png">
 <meta name="theme-color" content="#1D3326">
-<script src="/analytics.js?v=2" defer></script>
+<script src="/analytics.js?v=3" defer></script>
 {''.join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False) + '</script>' + chr(10) for x in ld)}</head>
 <body>
 

@@ -1,7 +1,8 @@
 /* Google Analytics 4 (G-59WLMYDST0) for hafelelandscaping.com.
    Loads after the page has finished loading, so it never slows the first view.
    Also records the actions that matter to the business:
-   estimate requests, call taps, text taps and email taps. */
+   estimate requests, call taps, text taps and email taps, each also sent as
+   generate_lead, plus the steps of the estimate form (estimate_start, estimate_details). */
 (function () {
   var ID = 'G-59WLMYDST0';
   window.dataLayer = window.dataLayer || [];
@@ -18,7 +19,24 @@
   function later() { (window.requestIdleCallback || function (f) { setTimeout(f, 200); })(load, {timeout: 3000}); }
   if (document.readyState === 'complete') later(); else addEventListener('load', later);
 
-  window.hafTrack = function (name, params) { gtag('event', name, params || {}); };
+  // Every lead also sends Google's standard generate_lead event, which fills the
+  // Analytics "Generate leads" reports (Overview, Lead acquisition, Landing page).
+  var LEADS = {
+    estimate_request: 'Estimate form',
+    phone_call_click: 'Phone call',
+    text_click: 'Text message',
+    estimate_request_email: 'Estimate by email',
+    email_click: 'Email'
+  };
+  window.hafTrack = function (name, params) {
+    params = params || {};
+    gtag('event', name, params);
+    if (LEADS[name]) {
+      var p = {lead_source: LEADS[name]};
+      for (var k in params) p[k] = params[k];
+      gtag('event', 'generate_lead', p);
+    }
+  };
 
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]');
