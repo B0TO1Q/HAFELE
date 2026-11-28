@@ -277,11 +277,29 @@
     if (ws) {
       var base = 'assets/img/w/' + stem;
       var mid = ws.indexOf(1200) > -1 ? 1200 : ws[ws.length - 1];
-      return '<div class="svc-media"><img src="' + base + '-' + mid + '.webp" srcset="' +
+      // data-src: held until the page has loaded so the hero photo gets the bandwidth first
+      return '<div class="svc-media"><img data-src="' + base + '-' + mid + '.webp" data-srcset="' +
         ws.map(function (w) { return base + '-' + w + '.webp ' + w + 'w'; }).join(', ') +
-        '" sizes="(max-width: 720px) 100vw, (max-width: 1000px) 50vw, 420px" alt="' + esc(m.alt) + '" loading="lazy" decoding="async"></div>';
+        '" sizes="(max-width: 720px) 100vw, (max-width: 1000px) 50vw, 420px" alt="' + esc(m.alt) + '" decoding="async"></div>';
     }
-    return '<div class="svc-media"><img src="' + m.img + '" alt="' + esc(m.alt) + '" loading="lazy" decoding="async"></div>';
+    return '<div class="svc-media"><img data-src="' + m.img + '" alt="' + esc(m.alt) + '" decoding="async"></div>';
+  }
+  // Load held card photos after the page finishes loading, each as it nears the screen
+  function wakeImages(scope) {
+    function go() {
+      var imgs = scope.querySelectorAll('img[data-src]');
+      function show(img) {
+        if (img.dataset.srcset) img.srcset = img.dataset.srcset;
+        img.src = img.dataset.src;
+        img.removeAttribute('data-src');
+      }
+      if (!('IntersectionObserver' in window)) { Array.prototype.forEach.call(imgs, show); return; }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { show(e.target); io.unobserve(e.target); } });
+      }, {rootMargin: '600px 0px'});
+      Array.prototype.forEach.call(imgs, function (img) { io.observe(img); });
+    }
+    if (document.readyState === 'complete') go(); else window.addEventListener('load', go);
   }
   var list = document.getElementById('svc-list');
   if (list) {
@@ -292,7 +310,7 @@
       '<div class="svc-links"><a class="svc-cta" href="#book" data-pick="' + s.id + '">Request an Estimate</a>' +
       '<a class="svc-more" href="services.html#' + ANCHOR[s.id] + '">Details</a></div></li>';
   }).join('');
-
+  wakeImages(list);
   }
 
   // Any "Request an estimate" link with data-pick preselects that service

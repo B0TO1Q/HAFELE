@@ -38,6 +38,18 @@ for path in sorted(glob.glob(os.path.join(IMG, '*.jpg'))):
         done.append(w)
     variants[stem] = (done, W, H)
 
+# Phone hero: phones show only the middle strip of the wide hero under a dark tint,
+# so they get a narrow, lightly softened crop (~30 KB instead of ~100 KB).
+# index.html serves it through <picture> for screens up to 600px wide.
+_hp = os.path.join(IMG, 'hero.jpg')
+_hm = os.path.join(OUT, 'hero-m.webp')
+if os.path.exists(_hp) and (not os.path.exists(_hm) or os.path.getmtime(_hm) < os.path.getmtime(_hp)):
+    from PIL import ImageFilter
+    _im = Image.open(_hp).convert('RGB'); _W, _H = _im.size
+    _cw = int(_W * 0.40); _x = (_W - _cw) // 2
+    _im.crop((_x, 0, _x + _cw, _H)).resize((480, round(_H * 480 / _cw)), Image.LANCZOS) \
+       .filter(ImageFilter.GaussianBlur(0.9)).save(_hm, 'WEBP', quality=52, method=6)
+
 BIG = re.compile(r'class="(?:post-figure|town-figure|svc-row-media|about-media)')
 TAG = re.compile(r'<img\b([^>]*?)\bsrc="(/?)assets/img/([a-z0-9-]+)\.jpg(?:\?v=\d+)?"([^>]*)>')
 

@@ -189,7 +189,7 @@ def foot(title='Your Property, in Good Hands.'):
 <footer class="footer">
   <div class="wrap">
     <div class="footer-grid">
-      <img class="footer-logo" src="/assets/logo/lockup-gold.png" alt="Hafele Landscaping &amp; Snow Removal LLC" width="860" height="719">
+      <img class="footer-logo" loading="lazy" decoding="async" src="/assets/logo/lockup-gold.png" alt="Hafele Landscaping &amp; Snow Removal LLC" width="860" height="719">
       <div class="fcol">
         <span class="fh">Contact</span>
         <a href="tel:+12035606079">(203) 560-6079</a>
