@@ -25,7 +25,6 @@ automatically without the customer hitting send.
 ## Details used
 
 - Phone: (203) 560-6079 · Email: hafelelandscapingllc@gmail.com
-- 227 Covey Rd, Burlington, CT 06013
 - Replies within 24 hours
 - Towns: Avon, Bristol, Burlington, Canton, Collinsville, Farmington, Harwinton,
   Litchfield, New Hartford, Northfield, Plymouth, Terryville, Thomaston,
