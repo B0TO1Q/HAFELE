@@ -1,18 +1,18 @@
-/* Google Analytics (Google tag GTM-W5HDWHFT) for hafelelandscaping.com.
+/* Google Analytics 4 (G-59WLMYDST0) for hafelelandscaping.com.
    Loads after the page has finished loading, so it never slows the first view.
    Also records the actions that matter to the business:
    estimate requests, call taps, text taps and email taps. */
 (function () {
-  var ID = 'GTM-W5HDWHFT';
+  var ID = 'G-59WLMYDST0';
   window.dataLayer = window.dataLayer || [];
   window.gtag = function () { dataLayer.push(arguments); };
   gtag('js', new Date());
-  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+  gtag('config', ID);
 
   function load() {
     var s = document.createElement('script');
     s.async = true;
-    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + ID;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
     document.head.appendChild(s);
   }
   function later() { (window.requestIdleCallback || function (f) { setTimeout(f, 200); })(load, {timeout: 3000}); }
