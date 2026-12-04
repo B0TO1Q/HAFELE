@@ -105,6 +105,120 @@ Torrington’s downtown sits in the Naugatuck River valley, with neighborhoods c
   ('Do you serve Torringford and Burrville?', 'Yes. We serve neighborhoods across Torrington, including Torringford, Burrville and Drakeville.'),
   ('Can you repair plow damage to my lawn in spring?', 'Yes. Spring cleanups include clearing sand and gravel from the lawn edge, leveling ruts and seeding spots damaged over the winter.'),
  ]),
+dict(
+ name='Bristol', slug='bristol-ct', county='Hartford County', img='work-05.jpg',
+ alt='Striped front lawn at a Cape-style home on a sunny fall day',
+ near=['Burlington', 'Plymouth', 'Farmington', 'Terryville'],
+ areas='Forestville, Edgewood, Federal Hill, Chippens Hill, the neighborhoods around Lake Compounce, and the streets along Routes 6, 69 and 72',
+ intro='Bristol borders Burlington, so Bristol homes sit right on our route. From Chippens Hill to Forestville, Hafele keeps Bristol lawns sharp in summer and Bristol driveways open all winter.',
+ local='''## Bristol yards, block by block
+
+Bristol is a bigger, busier town than most on our route, and its properties range from tight city lots to wooded hillside homes:
+
+- **Neighborhood lots.** In Forestville, Edgewood and Federal Hill, yards are smaller and closer together. Clean edges along sidewalks and driveways make the biggest difference there.
+- **Chippens Hill and the west side.** Higher, more wooded ground with bigger lots, more leaf drop and steeper driveways.
+- **Street-side plowing.** On busy Bristol streets the town plow can push a wall of snow back across the end of your driveway. Clearing that apron is part of the job.''',
+ seasons='Because Bristol sits next to our Burlington base, Bristol driveways are a natural fit for whole-season plowing. In spring, cleanups clear away road sand and matted leaves from lawn edges and beds.',
+ faq=[
+  ('Do you serve all of Bristol?', 'Yes. We serve neighborhoods across Bristol, including Forestville, Edgewood, Federal Hill and Chippens Hill.'),
+  ('Will you clear the snow the town plow leaves at the end of my driveway?', 'Yes. Clearing the end of the driveway is part of every visit, so you’re not left shoveling a snowbank to get out.'),
+  ('Do you mow smaller lots in Bristol?', 'Yes. Small and mid-size lots are part of our regular route, mowed, trimmed and edged on a weekly or every-two-week schedule.'),
+ ]),
+dict(
+ name='Harwinton', slug='harwinton-ct', county='Litchfield County', img='work-04.jpg',
+ alt='Freshly mowed backyard lawn running toward a wooded edge',
+ near=['Burlington', 'Torrington', 'Litchfield', 'New Hartford'],
+ areas='Harwinton center, the Lake Harwinton area, the farms and back roads off Routes 4, 72 and 118, and the wooded neighborhoods on the Burlington and Torrington lines',
+ intro='Harwinton is our neighbor to the west: quiet country roads, open fields and homes tucked into the woods. Hafele serves Harwinton homeowners with mowing, cleanups and snow removal straight from our Burlington base.',
+ local='''## What Harwinton properties need
+
+Harwinton is rural in the best way, and that brings its own kind of yard work:
+
+- **Big, open lots.** Many Harwinton homes sit on wide lawns cut from old farmland. Regular mowing keeps them looking kept instead of overgrown.
+- **Wooded edges.** Where the lawn meets the trees, leaves, branches and storm debris pile up. Fall and spring cleanups clear the edges and keep the woods from creeping in.
+- **Long country driveways.** Driveways here are often long, unpaved or gravel, and set well back from the road. They need a careful plow that clears the snow without tearing up the surface.''',
+ seasons='Harwinton sits up in the Litchfield Hills, where winters run colder and snowier than the valley towns, so whole-season plowing is the safest bet. In late summer, aeration and overseeding help big lawns thicken up before winter.',
+ faq=[
+  ('Do you plow gravel driveways in Harwinton?', 'Yes. We plow gravel and dirt driveways with care, so the snow comes off without scraping up the stone. Tell us your driveway surface when you request an estimate.'),
+  ('Can you mow a large property in Harwinton?', 'Yes. Large lots are a regular part of our route. A few photos with your estimate request help us see the size and layout.'),
+  ('Do you clear storm debris and branches?', 'Yes. Grounds maintenance includes clearing branches, leaves and storm debris from the lawn and beds.'),
+ ]),
+dict(
+ name='Litchfield', slug='litchfield-ct', county='Litchfield County', img='work-02.jpg',
+ alt='Colonial home above a long striped lawn in late-day light',
+ near=['Torrington', 'Harwinton', 'Northfield', 'Thomaston'],
+ areas='the Litchfield Green and the historic district, Bantam, Northfield, Milton, East Litchfield, and the homes around Bantam Lake and along Routes 202, 63, 118 and 254',
+ intro='Litchfield properties carry a lot of character, from the historic homes around the Green to lake houses near Bantam and farmland out toward Northfield. Hafele brings careful, consistent work to every one of them.',
+ local='''## Caring for Litchfield properties
+
+Litchfield is one of the most historic towns in Connecticut, and many properties here call for a lighter, more careful touch:
+
+- **Historic homes.** Older homes near the Green often have stone walls, mature trees and long-established beds. Trimming and edging around them matters as much as the mowing.
+- **Lake and country properties.** Around Bantam Lake and out toward Milton and Northfield, lots are bigger and more open, with longer mowing days and heavier fall cleanups.
+- **High-ground winters.** Litchfield sits high in the hills, and it often gets more snow and ice than towns to the south and east. A plow plan you can count on matters here.''',
+ seasons='Snow comes early in Litchfield and hangs on, so whole-season plowing is the plan to have. Fall leaf cleanups are big here too: the same old trees that make the town beautiful drop a lot of leaves.',
+ faq=[
+  ('Do you serve Bantam and Northfield?', 'Yes. We serve all of Litchfield, including Bantam, Northfield, Milton and East Litchfield.'),
+  ('Can you work carefully around stone walls and old plantings?', 'Yes. We trim and edge by hand around stone walls, mature trees and established beds, so nothing gets nicked or scalped.'),
+  ('Do you offer whole-season snow plowing in Litchfield?', 'Yes. We offer whole-season and per-storm snow removal. Seasonal customers are plowed automatically when it snows, with no call needed.'),
+ ]),
+dict(
+ name='New Hartford', slug='new-hartford-ct', county='Litchfield County', img='lawn-stripes.jpg',
+ alt='Close view of crisp diagonal stripes on a healthy lawn',
+ near=['Canton', 'Burlington', 'Harwinton', 'Torrington'],
+ areas='New Hartford center, Pine Meadow, Bakerville, Nepaug, the West Hill Lake area, and the homes along the Farmington River and Routes 44, 202 and 219',
+ intro='New Hartford is river-and-ridge country, from the village along the Farmington River to the hills around West Hill Lake. Hafele keeps New Hartford lawns looking sharp and New Hartford driveways clear all winter.',
+ local='''## New Hartford yards, from the river to the hills
+
+New Hartford’s terrain changes fast, and so does what each property needs:
+
+- **River-valley lawns.** Low ground along the Farmington River stays wet longer in spring. We wait until the ground can handle equipment so lawns don’t get rutted.
+- **Hillside homes.** Up toward Bakerville and West Hill, yards slope and driveways climb. Hydroseeding holds on a grade far better than dry seed when a lawn needs renovating.
+- **Wooded lots.** Heavy tree cover means big fall leaf loads and gutters that fill fast.''',
+ seasons='New Hartford borders Canton and sits a short drive from our Burlington base. Winter on the hills is serious, so whole-season plowing is the plan most homeowners here want. In fall, leaf cleanup and gutter cleaning go together.',
+ faq=[
+  ('Do you serve Pine Meadow and Bakerville?', 'Yes. We serve all of New Hartford, including Pine Meadow, Bakerville and Nepaug.'),
+  ('Can you plow a steep driveway in New Hartford?', 'Yes. Hillside driveways are part of our winter route. Send a photo of the driveway with your estimate request so we can see the grade.'),
+  ('Do you clean gutters in New Hartford?', 'Yes. Gutter clearing is one of our services, and it’s worth doing once the leaves are down each fall.'),
+ ]),
+dict(
+ name='Plymouth', slug='plymouth-ct', county='Litchfield County', img='fall-cleanup.jpg',
+ alt='Wooded yard during a fall cleanup',
+ near=['Terryville', 'Bristol', 'Thomaston', 'Harwinton'],
+ areas='Terryville, Plymouth Center, Pequabuck, and the neighborhoods along Routes 6, 72 and 262',
+ intro='Plymouth, including Terryville, sits between Bristol and Thomaston, and it’s a regular stop on our route. Hafele handles Plymouth lawns, cleanups and driveways season after season.',
+ local='''## What Plymouth properties need
+
+Plymouth mixes the village streets of Terryville with hilly, wooded land around Plymouth Center:
+
+- **Terryville neighborhoods.** Mid-size yards where regular mowing and clean edges keep a property looking cared for all season.
+- **Hills and woods.** Outside the village, yards are often sloped and shaded, with heavy leaf drop in the fall and more debris after storms.
+- **Winter on the ridge.** Plymouth is higher than Bristol next door, and that usually means more snow. Driveways here need to be cleared early and fully.''',
+ seasons='Whole-season plowing keeps Plymouth driveways on our route automatically, so there’s no call needed when it snows. In spring, cleanups clear out sand, plow damage and matted leaves before the first mow.',
+ faq=[
+  ('Do you serve Terryville?', 'Yes. Terryville is part of Plymouth and part of our regular route for mowing, cleanups and snow removal.'),
+  ('Do you do fall leaf cleanups in Plymouth?', 'Yes. Fall cleanups clear leaves from the lawn and beds so the grass doesn’t get smothered over the winter.'),
+  ('Can you fix plow damage to my lawn in spring?', 'Yes. Spring cleanups include clearing sand and gravel off the lawn edge, leveling ruts and seeding damaged spots.'),
+ ]),
+dict(
+ name='Thomaston', slug='thomaston-ct', county='Litchfield County', img='work-07.jpg',
+ alt='Wide striped lawn edged by trees under a clear blue sky',
+ near=['Plymouth', 'Litchfield', 'Torrington', 'Harwinton'],
+ areas='downtown Thomaston, the neighborhoods on both sides of the Naugatuck River valley, the area near Thomaston Dam, and the homes along Routes 6, 109 and 254',
+ intro='Thomaston sits in the Naugatuck River valley with neighborhoods climbing the hills on both sides. Hafele serves Thomaston homeowners from the first spring cleanup to the last storm of winter.',
+ local='''## What Thomaston properties need
+
+Thomaston is a valley town, and the hills around it shape most of the work:
+
+- **Hillside lots.** Many homes sit on a slope above the river. Even mowing on a grade, and seeding that stays put, take the right equipment and experience.
+- **Older neighborhoods.** Near downtown, established yards with mature trees and tight spaces need careful trimming and tidy edges.
+- **Valley winters.** Snow and ice on Thomaston’s hills can make a driveway impossible to climb if it isn’t cleared early.''',
+ seasons='Winter matters most on Thomaston’s hills, so whole-season plowing is the plan to have. In late summer, aeration and overseeding help thin or shaded lawns come back thicker.',
+ faq=[
+  ('Do you plow hillside driveways in Thomaston?', 'Yes. Hillside driveways are part of our winter route. Request an estimate with a photo of your driveway and we’ll confirm.'),
+  ('Do you offer weekly mowing in Thomaston?', 'Yes. We offer weekly and every-two-week mowing, finished with trimmed edges and clean stripes.'),
+  ('Can you help a thin, shady lawn?', 'Yes. Aeration and overseeding in late summer is usually the fix. Send a few photos with your estimate request.'),
+ ]),
 ]
 
 SVCS = [('Lawn & Turf Care', 'mow', 'mowing', 'Weekly or every-two-week mowing, trimming and edging, finished with crisp stripes.'),
@@ -223,6 +337,8 @@ def foot(title='Your Property, in Good Hands.'):
 BUSINESS = {"@type": "LandscapingBusiness", "@id": SITE + "/#business", "name": "Hafele Landscaping & Snow Removal LLC",
             "url": SITE + "/", "telephone": "+1-203-560-6079", "image": SITE + "/assets/img/hero.jpg"}
 bySlug = {t['name']: t for t in TOWNS}
+VILLAGES = {'Collinsville': 'Canton', 'Unionville': 'Farmington', 'Terryville': 'Plymouth', 'Northfield': 'Litchfield'}
+for v, p in VILLAGES.items(): bySlug[v] = bySlug[p]
 base = os.path.join(REPO, 'service-areas'); os.makedirs(base, exist_ok=True)
 
 for t in TOWNS:
@@ -247,7 +363,7 @@ for t in TOWNS:
   <div class="wrap page-head-in">
     <div>
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/service-areas/">Service Areas</a><span aria-hidden="true">/</span><span>{e(t["county"])}</span></nav>
-      <h1 class="page-title"><span class="phr">Lawn Care &amp; Snow Removal</span> <span class="phr">in {e(n)}, CT.</span></h1>
+      <h1 class="page-title"><span class="phr">Lawn Care &amp;</span> <span class="phr">Snow Removal</span> <span class="phr">in {e(n)}, CT.</span></h1>
       <p class="hero-trust town-trust"><span>Licensed &amp; Insured</span><span>BBB Accredited</span><span>5.0 on Google</span></p>
     </div>
     <a class="btn btn-gold" href="/#book">Request an Estimate</a>
@@ -305,7 +421,7 @@ cards = ''.join(f'''
       </a>''' for t in TOWNS)
 towns = ''.join((f'<li><a href="/service-areas/{bySlug[x]["slug"]}/">{e(x)}</a></li>' if x in bySlug else f'<li>{e(x)}</li>') for x in ALL_TOWNS)
 hub = head('Service Areas: Lawn Care & Snow Removal in 15 CT Towns | Hafele',
-           'Hafele serves 15 towns in Hartford and Litchfield counties, including Burlington, Avon, Farmington, Canton and Torrington. Lawn care, cleanups and snow removal.',
+           'Hafele serves 15 towns in Hartford and Litchfield counties, including Burlington, Avon, Bristol, Canton, Litchfield and Torrington. Lawn care, cleanups and snow removal.',
            url, ld) + f'''
 <section class="page-head">
   <div class="wrap page-head-in">
