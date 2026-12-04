@@ -10,6 +10,151 @@ DATE = '2026-11-26'
 
 POSTS = [
 dict(
+ slug='prepare-driveway-for-snow-plowing', tag='Snow Removal', svc='snow', date='2026-12-04',
+ img='snow-plowing.jpg', alt='Plow truck clearing a snowy residential driveway',
+ title='How to Get Your Driveway Ready Before the First Big Storm',
+ seo='How to Prep Your Driveway for Snow Plowing in CT',
+ desc='Stake the edges, clear the clutter, mark what’s hidden. A 30-minute checklist that saves your lawn, your landscaping and your plow driver a lot of trouble.',
+ body='''
+Once a foot of snow is on the ground, your driveway looks like one flat white field. Your plow driver can’t see the edge of the pavement, the sprinkler head by the walk or the garden hose you left out in October.
+
+Thirty minutes of prep before the first storm protects your lawn and landscaping, and gets you plowed out faster all winter. Here’s the checklist.
+
+## 1. Stake the edges
+
+Driveway markers are the single most useful thing you can do. These are the tall, thin stakes with a reflector on top, sold at any hardware store.
+
+- **Put one every 10 to 15 feet** along both sides of the driveway, and closer together on curves.
+- **Set them right at the edge of the pavement**, not out in the lawn. The plow follows the stakes.
+- **Mark the corners** where the driveway meets the road and the garage apron.
+- **Do it before the ground freezes.** Once it’s frozen solid, stakes are hard to push in.
+
+Without stakes, the plow is guessing where the pavement ends, and the lawn along the edge is what pays for it.
+
+## 2. Mark everything that hides under snow
+
+Walk the driveway and look for anything a plow blade could catch. Put a stake next to each one:
+
+- Landscape lights and sprinkler heads
+- Low walls, curbing and the edges of raised beds
+- Drainage grates and catch basins
+- Walkway pavers or a stone border that sits higher than the driveway
+- Boulders, or a fire hydrant near the end of the drive
+
+## 3. Clear the clutter
+
+Anything left on the driveway in December is going to be frozen in place until March. Put away:
+
+- Garden hoses, planters, bikes and kids’ toys
+- Leftover fall decorations and doormats at the garage
+- Portable basketball hoops near the edge of the driveway
+
+## 4. Fix what will get worse
+
+- **Loose pavers or broken asphalt edges.** A plow blade can catch them and tear them up. Point them out to your plow company now.
+- **Low branches over the driveway.** Heavy, wet snow bends them down into the truck’s path. Trim anything hanging lower than about 10 feet.
+- **Clogged gutters.** Clogged gutters overflow and freeze, and the water often lands right on the walkway or driveway as ice. Clean them once the leaves are down.
+
+## 5. Plan where the cars go
+
+A plow can’t clear around a car. If you can, park in the garage or at one end of the driveway during a storm, and park in the same spot every time so your plow driver knows what to expect.
+
+## 6. Tell your plow company the details
+
+A quick note now saves confusion at 4 a.m. later. Let them know:
+
+- **Where to put the snow**, and where not to put it (on top of the shrubs, or against the fence).
+- **Your driveway surface.** Gravel and dirt driveways are plowed differently from asphalt.
+- **What time you leave in the morning**, if you have an early commute.
+- **Anything new** since last winter: a new walkway, new plantings, a fence.
+
+## 7. Stock up before the rush
+
+Buy ice melt and a good shovel before the first storm, when the shelves are still full. For steps and walkways, see our guide to [ice melt that won’t wreck your concrete or hurt your dog](/blog/ice-melt-concrete-pets/).
+
+## Not on a plow route yet?
+
+If you haven’t lined up snow removal, now is the time. Read [whole-season vs. per-storm contracts](/blog/snow-removal-contract-connecticut/) to see which fits you. Hafele Landscaping & Snow Removal plows residential driveways across 15 towns in Hartford and Litchfield counties, with both whole-season and per-storm [snow removal](/services.html#snow). On our route, we arrive when it snows.
+'''),
+dict(
+ slug='ice-melt-concrete-pets', tag='Snow Removal', svc='snow', date='2026-12-04',
+ img='work-05.jpg', alt='Asphalt driveway beside a front lawn at a Cape-style home',
+ title='Ice Melt That Won’t Wreck Your Concrete or Hurt Your Dog',
+ seo='Best Ice Melt for Concrete and Pets in Connecticut',
+ desc='Rock salt, calcium chloride, magnesium chloride, “pet safe” blends: what each one does to your concrete, your lawn and your dog’s paws, and what to use instead.',
+ body='''
+Every ice melt on the shelf promises to work faster and colder than the next one. Very few bags tell you what the product does to your steps, your lawn or your dog.
+
+Here’s a plain-English guide for Connecticut homeowners.
+
+## The main types, compared
+
+**Rock salt (sodium chloride)**
+- The cheapest and most common option.
+- Works well down to about 15°F. Below that it slows way down.
+- Hard on concrete over time, kills the grass along the driveway edge, and irritates paws.
+
+**Calcium chloride**
+- Works in much colder weather, down to around −25°F, and works fast.
+- Can damage concrete when overused.
+- The most dangerous for pets: it can burn paws, and if a dog eats it, it can cause sores in the mouth and stomach.
+
+**Magnesium chloride**
+- Works in cold weather and is generally gentler on plants than rock salt.
+- Often sold in “pet friendly” blends, but it can still upset a dog’s stomach.
+- Research shows it can still chemically damage concrete, so don’t treat it as concrete-safe.
+
+**Calcium magnesium acetate (CMA)**
+- The gentlest option for concrete and plants.
+- Expensive, and doesn’t work well below about 20°F.
+
+**Urea-based “pet safe” products**
+- Gentler on paws, but only effective down to about 25°F.
+- Too much of it runs off into the lawn and beds as fertilizer.
+
+**Sand or grit**
+- Melts nothing, but gives you traction right away at any temperature.
+- Safe for concrete, pets and plants. Sweep it up in spring.
+
+## Never use these on concrete
+
+Avoid any product with **ammonium nitrate or ammonium sulfate**. They’re fertilizers sometimes sold as ice melt, and they chemically attack concrete and can quickly ruin the surface.
+
+## New concrete? Skip ice melt the first winter
+
+Concrete keeps curing and gaining strength for months after it’s poured. Concrete industry groups recommend keeping all ice melt off it during its first winter. Use sand for traction instead.
+
+## About “pet safe” labels
+
+There’s no rule for what can be called pet safe, so the label alone doesn’t mean much. Even the gentler products can cause vomiting or diarrhea if a dog licks enough of them off its paws. To keep your dog safe:
+
+- **Wipe or rinse paws** after every walk. Keep a towel by the door.
+- **Use less product**, only where people actually walk.
+- **Try booties** if your dog will wear them.
+- **Keep dogs off freshly treated areas** until the ice melts.
+
+If your dog is drooling, vomiting or acting off after getting into ice melt, call your vet or the ASPCA Animal Poison Control Center at (888) 426-4435.
+
+## How to use less and get better results
+
+- **Shovel or plow first.** Ice melt is for the thin layer that’s left, not for a foot of snow.
+- **Spread it thin.** A light scatter works. Piles of pellets don’t work faster; they just soak into the concrete and the lawn.
+- **Put some down before the storm** on steps and walkways, so ice can’t bond to the surface.
+- **Keep it off the lawn and beds.** Grass and shrubs along the driveway turn brown in spring from salt.
+- **Sweep up leftovers** once the ice is gone, so they don’t track inside.
+
+## Our pick for most homes
+
+- **Steps and walkways:** a CMA or magnesium chloride blend, used lightly.
+- **Pet paths:** sand, or a urea-based product, and wipe paws afterward.
+- **Concrete less than a year old:** sand only.
+- **Deep cold below about 15°F:** a calcium chloride blend, used sparingly and kept away from dogs.
+
+## Let the plow do the heavy lifting
+
+The less snow left behind, the less ice melt you need. A clean, early plow keeps snow from getting packed into ice in the first place. See how to [get your driveway ready before the first big storm](/blog/prepare-driveway-for-snow-plowing/), or learn about Hafele’s whole-season and per-storm [snow removal](/services.html#snow) across Hartford and Litchfield counties. If salt has browned the edge of your lawn by spring, a [spring cleanup](/blog/spring-yard-cleanup-connecticut/) with spot seeding brings it back.
+'''),
+dict(
  slug='snow-removal-contract-connecticut', tag='Snow Removal', svc='snow',
  img='snow-plowing.jpg', alt='Plow truck clearing a snowy residential driveway',
  title='Snow Removal Contracts in Connecticut: Whole-Season vs. Per-Storm',
@@ -43,7 +188,7 @@ If you live in Burlington, Avon, Farmington, Canton or anywhere in the Farmingto
 
 ## Book before the first storm
 
-Seasonal routes fill up. Once a company's route is full, it can't safely add driveways without making everyone wait longer. Signing up in October or November gets you on the route before the rush.
+Seasonal routes fill up. Once a company's route is full, it can't safely add driveways without making everyone wait longer. Signing up in October or November gets you on the route before the rush. Once you're signed up, take half an hour to [get your driveway ready](/blog/prepare-driveway-for-snow-plowing/) before the first storm.
 
 ## Snow removal from Hafele
 
@@ -378,7 +523,7 @@ os.makedirs(os.path.join(REPO, 'blog'), exist_ok=True)
 for i, p in enumerate(POSTS):
     url = f'{SITE}/blog/{p["slug"]}/'
     ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p['title'], "description": p['desc'],
-          "image": f'{SITE}/assets/img/{p["img"]}', "datePublished": DATE, "dateModified": DATE, "mainEntityOfPage": url,
+          "image": f'{SITE}/assets/img/{p["img"]}', "datePublished": p.get("date", DATE), "dateModified": p.get("date", DATE), "mainEntityOfPage": url,
           "author": {"@type": "Organization", "name": "Hafele Landscaping & Snow Removal LLC", "url": SITE + '/'},
           "publisher": {"@type": "Organization", "name": "Hafele Landscaping & Snow Removal LLC", "logo": {"@type": "ImageObject", "url": f'{SITE}/assets/logo/lockup-green.png'}}}
     others = [q for q in POSTS if q is not p][:3]
