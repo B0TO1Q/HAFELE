@@ -279,7 +279,7 @@ Hafele Landscaping & Snow Removal does fall cleanups, gutter cleaning and snow r
 '''),
 dict(
  slug='how-often-to-mow-lawn-connecticut', tag='Lawn & Turf Care', svc='mow',
- img='work-07.jpg', alt='Freshly striped lawn under a clear blue sky',
+ img='backyard-mower.jpg', alt='Zero-turn mower on a freshly striped backyard lawn, seen from the deck',
  title='How Often Should You Mow in a Connecticut Summer?',
  seo='How Often to Mow Your Lawn in Connecticut (and How High)',
  desc='Weekly or every two weeks? How often to mow a CT lawn, the right height for summer, and why cutting too short invites weeds and brown spots.',
@@ -361,7 +361,7 @@ Hafele Landscaping & Snow Removal handles [seeding and hydroseeding](/services.h
 '''),
 dict(
  slug='spring-yard-cleanup-connecticut', tag='Spring Cleanup', svc='maint',
- img='work-05.jpg', alt='Freshly maintained beds and lawn after a spring cleanup',
+ img='hillside-colonial.jpg', alt='Freshly striped hillside lawn in early spring, trees still bare',
  title='Spring Yard Cleanup Checklist for Connecticut Homeowners',
  seo='Spring Yard Cleanup Checklist for Connecticut Homes',
  desc='Winter leaves a mess. A step-by-step spring cleanup checklist for CT yards: debris, beds, plow damage, gutters and the first mow.',
@@ -518,6 +518,11 @@ def foot(svc):
 '''
 
 e = html.escape
+
+# Where to anchor each photo when a slot crops it (default is the center).
+POS = {'country-lot.jpg': '50% 12%', 'work-04.jpg': '50% 38%', 'work-02.jpg': '50% 25%', 'backyard-mower.jpg': '50% 30%'}
+def pos(img):
+    return f' style="object-position: {POS[img]}"' if img in POS else ''
 os.makedirs(os.path.join(REPO, 'blog'), exist_ok=True)
 
 for i, p in enumerate(POSTS):
@@ -538,7 +543,7 @@ for i, p in enumerate(POSTS):
     </div>
   </header>
   <div class="wrap">
-    <figure class="post-figure"><img src="/assets/img/{p["img"]}" alt="{e(p["alt"])}"></figure>
+    <figure class="post-figure"><img src="/assets/img/{p["img"]}" alt="{e(p["alt"])}"{pos(p["img"])}></figure>
     <div class="prose">
 {md(p["body"])}
       <p class="post-ask"><a class="btn btn-solid" href="/?service={p["svc"]}#book">Request an Estimate</a><span>Send a few photos and we’ll reply within 24 hours.</span></p>
@@ -557,7 +562,7 @@ for i, p in enumerate(POSTS):
 
 cards = ''.join(f'''
       <a class="post-card" href="/blog/{p["slug"]}/">
-        <span class="post-card-media"><img src="/assets/img/{p["img"]}" alt="" loading="lazy"></span>
+        <span class="post-card-media"><img src="/assets/img/{p["img"]}" alt="" loading="lazy"{pos(p["img"])}></span>
         <span class="post-tag">{e(p["tag"])}</span>
         <span class="post-card-title">{e(p["title"])}</span>
         <span class="post-card-dek">{e(p["desc"])}</span>

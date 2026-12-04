@@ -74,10 +74,10 @@
   var EMAIL = 'hafelelandscapingllc@gmail.com';
 
   // media: a real Hafele job photo/video, or null for the logo panel (until photos are added)
-  /* WEBP-SIZES */ var WEBP = {"backyard-hillside":[800,1200],"fall-cleanup":[800,1200],"gutters":[800,1200],"hero":[800,1200,1800],"hydroseeding":[800,1200],"lawn-stripes":[574],"sign":[800,1200],"snow-plowing":[800,1200],"work-01":[800,1200],"work-02":[800,1200],"work-04":[800,1200],"work-05":[800,1200],"work-06":[800,1200],"work-07":[800,1200]}; /* /WEBP-SIZES */
+  /* WEBP-SIZES */ var WEBP = {"backyard-hillside":[800,1200],"backyard-mower":[600],"country-lot":[600],"estate-circle-drive":[600],"estate-curved-stripes":[600],"fall-cleanup":[800,1200],"fenced-lot":[600],"gutters":[800,1200],"hero":[800,1200,1800],"hillside-colonial":[600],"hydroseeding":[800,1200],"side-yard-hydrangea":[600],"sign":[800,1200],"snow-plowing":[800,1200],"work-01":[800,1200],"work-02":[800,1200],"work-04":[800,1200],"work-05":[800,1200],"work-06":[800,1200],"work-07":[800,1200]}; /* /WEBP-SIZES */
   var SVCS = [
     { id: 'mow', label: 'Lawn & Turf Care', ask: 'I need my lawn mowed', freq: ['One-Time', 'Weekly', 'Every 2 Weeks'],
-      media: { img: 'assets/img/lawn-stripes.jpg?v=3', alt: 'Lawn mowed in bold diagonal stripes below a sunlit rise' } },
+      media: { img: 'assets/img/estate-curved-stripes.jpg', alt: 'Curved mowing stripes across the front lawn of a large gray home' } },
     { id: 'maint', label: 'Grounds Maintenance', ask: 'I need landscape maintenance',
       media: { img: 'assets/img/work-05.jpg', alt: 'Cape-style home with trimmed shrubs and a freshly mowed lawn' } },
     { id: 'seed', label: 'Lawn Renovation', ask: 'I need seeding / hydroseeding',

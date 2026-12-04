@@ -9,6 +9,11 @@ ALL_TOWNS = ["Avon", "Bristol", "Burlington", "Canton", "Collinsville", "Farming
              "New Hartford", "Northfield", "Plymouth", "Terryville", "Thomaston", "Torrington", "Unionville"]
 e = html.escape
 
+# Where to anchor each photo when a slot crops it (default is the center).
+POS = {'country-lot.jpg': '50% 12%', 'work-04.jpg': '50% 38%', 'work-02.jpg': '50% 25%', 'backyard-mower.jpg': '50% 30%'}
+def pos(img):
+    return f' style="object-position: {POS[img]}"' if img in POS else ''
+
 TOWNS = [
 dict(
  name='Burlington', slug='burlington-ct', county='Hartford County', img='hero.jpg',
@@ -68,8 +73,8 @@ Farmington mixes old and new in a way few towns do, and each kind of property as
   ('Do you clean gutters in Farmington?', 'Yes. Gutter clearing is one of our services, and it’s worth doing after the leaves are down each fall.'),
  ]),
 dict(
- name='Canton', slug='canton-ct', county='Hartford County', img='backyard-hillside.jpg',
- alt='Long striped backyard lawn climbing toward a house',
+ name='Canton', slug='canton-ct', county='Hartford County', img='work-04.jpg',
+ alt='Striped backyard lawn running out to a wooded edge',
  near=['Collinsville', 'Burlington', 'Avon', 'New Hartford'],
  areas='Collinsville, Canton Center, North Canton, and the neighborhoods along Routes 44, 179 and 202',
  intro='Canton sits right next door to our Burlington base, from the village of Collinsville to the quieter roads of Canton Center and North Canton. Hafele keeps Canton lawns sharp all season and Canton driveways clear all winter.',
@@ -106,8 +111,8 @@ Torrington’s downtown sits in the Naugatuck River valley, with neighborhoods c
   ('Can you repair plow damage to my lawn in spring?', 'Yes. Spring cleanups include clearing sand and gravel from the lawn edge, leveling ruts and seeding spots damaged over the winter.'),
  ]),
 dict(
- name='Bristol', slug='bristol-ct', county='Hartford County', img='work-05.jpg',
- alt='Striped front lawn at a Cape-style home on a sunny fall day',
+ name='Bristol', slug='bristol-ct', county='Hartford County', img='fenced-lot.jpg',
+ alt='Freshly striped lawn along a white fence and a row of arborvitae',
  near=['Burlington', 'Plymouth', 'Farmington', 'Terryville'],
  areas='Forestville, Edgewood, Federal Hill, Chippens Hill, the neighborhoods around Lake Compounce, and the streets along Routes 6, 69 and 72',
  intro='Bristol borders Burlington, so Bristol homes sit right on our route. From Chippens Hill to Forestville, Hafele keeps Bristol lawns sharp in summer and Bristol driveways open all winter.',
@@ -125,8 +130,8 @@ Bristol is a bigger, busier town than most on our route, and its properties rang
   ('Do you mow smaller lots in Bristol?', 'Yes. Small and mid-size lots are part of our regular route, mowed, trimmed and edged on a weekly or every-two-week schedule.'),
  ]),
 dict(
- name='Harwinton', slug='harwinton-ct', county='Litchfield County', img='work-04.jpg',
- alt='Freshly mowed backyard lawn running toward a wooded edge',
+ name='Harwinton', slug='harwinton-ct', county='Litchfield County', img='country-lot.jpg',
+ alt='Large crosshatch-striped lawn rising toward a house in the trees',
  near=['Burlington', 'Torrington', 'Litchfield', 'New Hartford'],
  areas='Harwinton center, the Lake Harwinton area, the farms and back roads off Routes 4, 72 and 118, and the wooded neighborhoods on the Burlington and Torrington lines',
  intro='Harwinton is our neighbor to the west: quiet country roads, open fields and homes tucked into the woods. Hafele serves Harwinton homeowners with mowing, cleanups and snow removal straight from our Burlington base.',
@@ -144,8 +149,8 @@ Harwinton is rural in the best way, and that brings its own kind of yard work:
   ('Do you clear storm debris and branches?', 'Yes. Grounds maintenance includes clearing branches, leaves and storm debris from the lawn and beds.'),
  ]),
 dict(
- name='Litchfield', slug='litchfield-ct', county='Litchfield County', img='work-02.jpg',
- alt='Colonial home above a long striped lawn in late-day light',
+ name='Litchfield', slug='litchfield-ct', county='Litchfield County', img='estate-circle-drive.jpg',
+ alt='Large shingle-style home with striped lawns on both sides of a circular drive',
  near=['Torrington', 'Harwinton', 'Northfield', 'Thomaston'],
  areas='the Litchfield Green and the historic district, Bantam, Northfield, Milton, East Litchfield, and the homes around Bantam Lake and along Routes 202, 63, 118 and 254',
  intro='Litchfield properties carry a lot of character, from the historic homes around the Green to lake houses near Bantam and farmland out toward Northfield. Hafele brings careful, consistent work to every one of them.',
@@ -163,8 +168,8 @@ Litchfield is one of the most historic towns in Connecticut, and many properties
   ('Do you offer whole-season snow plowing in Litchfield?', 'Yes. We offer whole-season and per-storm snow removal. Seasonal customers are plowed automatically when it snows, with no call needed.'),
  ]),
 dict(
- name='New Hartford', slug='new-hartford-ct', county='Litchfield County', img='lawn-stripes.jpg',
- alt='Close view of crisp diagonal stripes on a healthy lawn',
+ name='New Hartford', slug='new-hartford-ct', county='Litchfield County', img='side-yard-hydrangea.jpg',
+ alt='Striped side yard running back to the woods, past white hydrangeas',
  near=['Canton', 'Burlington', 'Harwinton', 'Torrington'],
  areas='New Hartford center, Pine Meadow, Bakerville, Nepaug, the West Hill Lake area, and the homes along the Farmington River and Routes 44, 202 and 219',
  intro='New Hartford is river-and-ridge country, from the village along the Farmington River to the hills around West Hill Lake. Hafele keeps New Hartford lawns looking sharp and New Hartford driveways clear all winter.',
@@ -182,8 +187,8 @@ New Hartford’s terrain changes fast, and so does what each property needs:
   ('Do you clean gutters in New Hartford?', 'Yes. Gutter clearing is one of our services, and it’s worth doing once the leaves are down each fall.'),
  ]),
 dict(
- name='Plymouth', slug='plymouth-ct', county='Litchfield County', img='fall-cleanup.jpg',
- alt='Wooded yard during a fall cleanup',
+ name='Plymouth', slug='plymouth-ct', county='Litchfield County', img='work-02.jpg',
+ alt='Colonial home above a long striped lawn, with wooded hills behind',
  near=['Terryville', 'Bristol', 'Thomaston', 'Harwinton'],
  areas='Terryville, Plymouth Center, Pequabuck, and the neighborhoods along Routes 6, 72 and 262',
  intro='Plymouth, including Terryville, sits between Bristol and Thomaston, and it’s a regular stop on our route. Hafele handles Plymouth lawns, cleanups and driveways season after season.',
@@ -374,7 +379,7 @@ for t in TOWNS:
   <div class="wrap town-grid">
     <div class="prose town-prose">
       <p class="town-intro">{e(t["intro"])}</p>
-      <figure class="town-figure"><img src="/assets/img/{t["img"]}" alt="{e(t["alt"])}"></figure>
+      <figure class="town-figure"><img src="/assets/img/{t["img"]}" alt="{e(t["alt"])}"{pos(t["img"])}></figure>
 {markdown.markdown(t["local"])}
       <h2>Through the seasons in {e(n)}</h2>
       <p>{e(t["seasons"])}</p>
@@ -414,7 +419,7 @@ url = SITE + '/service-areas/'
 ld = [{"@context": "https://schema.org", **BUSINESS, "areaServed": [{"@type": "City", "name": f"{x}, CT"} for x in ALL_TOWNS]}]
 cards = ''.join(f'''
       <a class="post-card" href="/service-areas/{t["slug"]}/">
-        <span class="post-card-media"><img src="/assets/img/{t["img"]}" alt="" loading="lazy"></span>
+        <span class="post-card-media"><img src="/assets/img/{t["img"]}" alt="" loading="lazy"{pos(t["img"])}></span>
         <span class="post-tag">{e(t["county"])}</span>
         <span class="post-card-title">{e(t["name"])}, CT</span>
         <span class="post-card-more">Lawn care &amp; snow removal in {e(t["name"])}</span>
