@@ -122,11 +122,11 @@ Bristol is a bigger, busier town than most on our route, and its properties rang
 
 - **Neighborhood lots.** In Forestville, Edgewood and Federal Hill, yards are smaller and closer together. Clean edges along sidewalks and driveways make the biggest difference there.
 - **Chippens Hill and the west side.** Higher, more wooded ground with bigger lots, more leaf drop and steeper driveways.
-- **Street-side plowing.** On busy Bristol streets the town plow can push a wall of snow back across the end of your driveway. Clearing that apron is part of the job.''',
+- **Busy streets.** On main roads, the town plow passes often and leaves heavy snow along the curb, so driveways here need clearing early in a storm.''',
  seasons='Because Bristol sits next to our Burlington base, Bristol driveways are a natural fit for whole-season plowing. In spring, cleanups clear away road sand and matted leaves from lawn edges and beds.',
  faq=[
   ('Do you serve all of Bristol?', 'Yes. We serve neighborhoods across Bristol, including Forestville, Edgewood, Federal Hill and Chippens Hill.'),
-  ('Will you clear the snow the town plow leaves at the end of my driveway?', 'Yes. Clearing the end of the driveway is part of every visit, so you’re not left shoveling a snowbank to get out.'),
+  ('Do you offer whole-season snow plowing in Bristol?', 'Yes. We offer whole-season and per-storm snow removal. Seasonal customers are plowed automatically when it snows, with no call needed.'),
   ('Do you mow smaller lots in Bristol?', 'Yes. Small and mid-size lots are part of our regular route, mowed, trimmed and edged on a weekly or every-two-week schedule.'),
  ]),
 dict(
@@ -141,10 +141,10 @@ Harwinton is rural in the best way, and that brings its own kind of yard work:
 
 - **Big, open lots.** Many Harwinton homes sit on wide lawns cut from old farmland. Regular mowing keeps them looking kept instead of overgrown.
 - **Wooded edges.** Where the lawn meets the trees, leaves, branches and storm debris pile up. Fall and spring cleanups clear the edges and keep the woods from creeping in.
-- **Long country driveways.** Driveways here are often long, unpaved or gravel, and set well back from the road. They need a careful plow that clears the snow without tearing up the surface.''',
+- **Long country driveways.** Driveways here are often long and set well back from the road, so a reliable plow matters when a storm hits.''',
  seasons='Harwinton sits up in the Litchfield Hills, where winters run colder and snowier than the valley towns, so whole-season plowing is the safest bet. In late summer, aeration and overseeding help big lawns thicken up before winter.',
  faq=[
-  ('Do you plow gravel driveways in Harwinton?', 'Yes. We plow gravel and dirt driveways with care, so the snow comes off without scraping up the stone. Tell us your driveway surface when you request an estimate.'),
+  ('Do you offer whole-season snow plowing in Harwinton?', 'Yes. We offer whole-season and per-storm snow removal. Seasonal customers are plowed automatically when it snows, with no call needed.'),
   ('Can you mow a large property in Harwinton?', 'Yes. Large lots are a regular part of our route. A few photos with your estimate request help us see the size and layout.'),
   ('Do you clear storm debris and branches?', 'Yes. Grounds maintenance includes clearing branches, leaves and storm debris from the lawn and beds.'),
  ]),
@@ -164,7 +164,7 @@ Litchfield is one of the most historic towns in Connecticut, and many properties
  seasons='Snow comes early in Litchfield and hangs on, so whole-season plowing is the plan to have. Fall leaf cleanups are big here too: the same old trees that make the town beautiful drop a lot of leaves.',
  faq=[
   ('Do you serve Bantam and Northfield?', 'Yes. We serve all of Litchfield, including Bantam, Northfield, Milton and East Litchfield.'),
-  ('Can you work carefully around stone walls and old plantings?', 'Yes. We trim and edge by hand around stone walls, mature trees and established beds, so nothing gets nicked or scalped.'),
+  ('Do you mow large properties in Litchfield?', 'Yes. Large lots are a regular part of our route. A few photos with your estimate request help us see the size and layout.'),
   ('Do you offer whole-season snow plowing in Litchfield?', 'Yes. We offer whole-season and per-storm snow removal. Seasonal customers are plowed automatically when it snows, with no call needed.'),
  ]),
 dict(
