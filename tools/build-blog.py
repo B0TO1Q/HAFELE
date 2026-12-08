@@ -441,8 +441,8 @@ def head(title, desc, url, img, extra=''):
 <header class="topbar">
   <div class="wrap topbar-in">
     <a href="/" class="brand" aria-label="Hafele Landscaping &amp; Snow Removal LLC — home">
-      <img class="brand-emblem" src="/assets/logo/emblem-green.png" alt="" width="400" height="286">
-      <img class="brand-word" src="/assets/logo/wordmark-green.png" alt="" width="834" height="210">
+      <img class="brand-emblem" src="/assets/logo/emblem-green-200.png" alt="" width="200" height="143">
+      <img class="brand-word" src="/assets/logo/wordmark-green-360.png" alt="" width="360" height="91">
     </a>
     <nav aria-label="Main" class="nav">
       <a class="dnav dnav-sec" href="/">Home</a>
@@ -486,7 +486,7 @@ def foot(svc):
 <footer class="footer">
   <div class="wrap">
     <div class="footer-grid">
-      <img class="footer-logo" loading="lazy" decoding="async" src="/assets/logo/lockup-gold.png" alt="Hafele Landscaping &amp; Snow Removal LLC" width="860" height="719">
+      <img class="footer-logo" loading="lazy" decoding="async" src="/assets/logo/lockup-gold-540.png" alt="Hafele Landscaping &amp; Snow Removal LLC" width="540" height="451">
       <div class="fcol">
         <span class="fh">Contact</span>
         <a href="tel:+12035606079">(203) 560-6079</a>

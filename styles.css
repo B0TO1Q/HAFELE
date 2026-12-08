@@ -401,6 +401,12 @@ h1, h2, h3, p { margin: 0; }
   to   { transform: translate3d(-6%, 3%, 0); opacity: 1; }
 }
 
+/* Hold the ambient motion still while the page loads, so the first view
+   settles at once; script.js adds .hf-live a moment after the load event. */
+html:not(.hf-live) .hero-img, html:not(.hf-live) .hero::before, html:not(.hf-live) .hero::after,
+html:not(.hf-live) .cta::before, html:not(.hf-live) .page-head::before, html:not(.hf-live) .footer::before,
+html:not(.hf-live) .care::before { animation-play-state: paused; }
+
 /* fade-up on scroll (only when the script turns it on) */
 html.hf-reveal .reveal { opacity: 0; transform: translate3d(0, 10px, 0); transition: opacity 1.6s cubic-bezier(.25,.1,.25,1), transform 1.8s cubic-bezier(.16,.84,.3,1); }
 html.hf-reveal .reveal.is-in { opacity: 1; transform: none; }

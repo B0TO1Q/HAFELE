@@ -15,8 +15,8 @@ from PIL import Image
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IMG = os.path.join(REPO, 'assets', 'img')
 OUT = os.path.join(IMG, 'w')
-WIDTHS = [800, 1200]          # cards and figures
-HERO_WIDTHS = [800, 1200, 1800]  # the full-width homepage photo
+WIDTHS = [480, 800, 1200]     # cards (480 fits a 420px card on desktop) and figures
+HERO_WIDTHS = [800, 1200, 1400, 1800]  # the full-width homepage photo
 HERO = {'hero'}
 SKIP = {'og.jpg'}
 os.makedirs(OUT, exist_ok=True)
@@ -29,12 +29,21 @@ for path in sorted(glob.glob(os.path.join(IMG, '*.jpg'))):
     stem = name[:-4]
     im = Image.open(path).convert('RGB')
     W, H = im.size
-    ws = [w for w in (HERO_WIDTHS if stem in HERO else WIDTHS) if w <= W] or [W]
+    widths = HERO_WIDTHS if stem in HERO else WIDTHS
+    # every listed width below the original, plus the original itself when it's smaller than the largest
+    ws = sorted(set([w for w in widths if w < W] + ([W] if W <= max(widths) else [])))
+    # the hero sits under a dark tint and a colour tone, so it takes heavier compression
+    q = 55 if stem in HERO else 60
     done = []
     for w in ws:
         out = os.path.join(OUT, f'{stem}-{w}.webp')
         if not os.path.exists(out) or os.path.getmtime(out) < os.path.getmtime(path):
-            im.resize((w, round(H * w / W)), Image.LANCZOS).save(out, 'WEBP', quality=60, method=6)
+            r = im.resize((w, round(H * w / W)), Image.LANCZOS)
+            if stem in HERO and w >= 1200:
+                # a touch of softening on the big desktop heroes: invisible under the tint, ~60% smaller
+                from PIL import ImageFilter
+                r = r.filter(ImageFilter.GaussianBlur(0.6))
+            r.save(out, 'WEBP', quality=q, method=6)
         done.append(w)
     variants[stem] = (done, W, H)
 
