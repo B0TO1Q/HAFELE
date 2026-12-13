@@ -74,7 +74,7 @@ Buy ice melt and a good shovel before the first storm, when the shelves are stil
 
 ## Not on a plow route yet?
 
-If you haven’t lined up snow removal, now is the time. Read [whole-season vs. per-storm contracts](/blog/snow-removal-contract-connecticut/) to see which fits you. Hafele Landscaping & Snow Removal plows residential driveways across 15 towns in Hartford and Litchfield counties, with both whole-season and per-storm [snow removal](/services.html#snow). On our route, we arrive when it snows.
+If you haven’t lined up snow removal, now is the time. Read [whole-season vs. per-storm contracts](/blog/snow-removal-contract-connecticut/) to see which fits you. Hafele Landscaping & Snow Removal plows residential driveways across 15 towns in Hartford and Litchfield counties, with both whole-season and per-storm [snow removal](/snow-removal/). On our route, we arrive when it snows.
 '''),
 dict(
  slug='ice-melt-concrete-pets', tag='Snow Removal', svc='snow', date='2026-12-04',
@@ -152,7 +152,7 @@ If your dog is drooling, vomiting or acting off after getting into ice melt, cal
 
 ## Let the plow do the heavy lifting
 
-The less snow left behind, the less ice melt you need. A clean, early plow keeps snow from getting packed into ice in the first place. See how to [get your driveway ready before the first big storm](/blog/prepare-driveway-for-snow-plowing/), or learn about Hafele’s whole-season and per-storm [snow removal](/services.html#snow) across Hartford and Litchfield counties. If salt has browned the edge of your lawn by spring, a [spring cleanup](/blog/spring-yard-cleanup-connecticut/) with spot seeding brings it back.
+The less snow left behind, the less ice melt you need. A clean, early plow keeps snow from getting packed into ice in the first place. See how to [get your driveway ready before the first big storm](/blog/prepare-driveway-for-snow-plowing/), or learn about Hafele’s whole-season and per-storm [snow removal](/snow-removal/) across Hartford and Litchfield counties. If salt has browned the edge of your lawn by spring, a [spring cleanup](/blog/spring-yard-cleanup-connecticut/) with spot seeding brings it back.
 '''),
 dict(
  slug='snow-removal-contract-connecticut', tag='Snow Removal', svc='snow',
@@ -192,7 +192,7 @@ Seasonal routes fill up. Once a company's route is full, it can't safely add dri
 
 ## Snow removal from Hafele
 
-Hafele Landscaping & Snow Removal plows residential driveways across 15 towns in Hartford and Litchfield counties. We offer both whole-season and per-storm [snow removal](/services.html#snow). Once you're on our route, we arrive when it snows, no call needed. We're licensed and insured.
+Hafele Landscaping & Snow Removal plows residential driveways across 15 towns in Hartford and Litchfield counties. We offer both whole-season and per-storm [snow removal](/snow-removal/). Once you're on our route, we arrive when it snows, no call needed. We're licensed and insured.
 '''),
 dict(
  slug='when-to-overseed-lawn-connecticut', tag='Lawn Renovation', svc='seed',

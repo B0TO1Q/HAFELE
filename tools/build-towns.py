@@ -383,6 +383,7 @@ for t in TOWNS:
 {markdown.markdown(t["local"])}
       <h2>Through the seasons in {e(n)}</h2>
       <p>{e(t["seasons"])}</p>
+      <p>See how our <a href="/snow-removal/">snow removal plans</a> work.</p>
       <h2>Where we work in {e(n)}</h2>
       <p>We serve homes across {e(n)}, including {e(t["areas"])}.</p>
     </div>
@@ -454,4 +455,86 @@ hub = head('Service Areas: Lawn Care & Snow Removal in 15 CT Towns | Hafele',
 </section>
 ''' + foot()
 open(os.path.join(base, 'index.html'), 'w').write(hub)
-print('built', len(TOWNS), 'towns')
+
+# ---- Snow Removal service page (/snow-removal/) ----
+# Only claims the site already makes elsewhere: residential driveways and commercial lots,
+# whole-season or per-storm, seasonal customers plowed automatically, 15 towns, licensed & insured.
+url = SITE + '/snow-removal/'
+SNOW_FAQ = [
+  ('Do you offer seasonal contracts or per-storm plowing?', 'Both. A whole-season contract puts you on our route for the winter, and we plow automatically when it snows, with no call needed. Per-storm service is billed for each plowing.'),
+  ('Do you plow commercial lots?', 'Yes. We plow residential driveways and commercial lots, for the whole season or per storm.'),
+  ('Which towns do you plow?', 'We plow across 15 towns in Hartford and Litchfield counties, from our home base in Burlington: Avon, Bristol, Burlington, Canton, Collinsville, Farmington, Harwinton, Litchfield, New Hartford, Northfield, Plymouth, Terryville, Thomaston, Torrington and Unionville.'),
+  ('When should I sign up for snow removal?', 'As early as you can. Seasonal routes fill up, and once a route is full it can’t safely take on more driveways. If winter has already started, request an estimate and we’ll tell you if there’s room.'),
+  ('How do I get a price?', 'Request an estimate with a few photos of your driveway or lot. Nate follows up personally, usually within 24 hours.'),
+]
+ld = [
+  {"@context": "https://schema.org", "@type": "Service", "name": "Snow removal and plowing", "serviceType": "Snow removal",
+   "description": "Residential driveway and commercial lot plowing, whole-season or per-storm, across 15 towns in Central Connecticut.",
+   "provider": BUSINESS, "areaServed": [{"@type": "City", "name": f"{x}, CT"} for x in ALL_TOWNS], "url": url},
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in SNOW_FAQ]},
+  {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
+    {"@type": "ListItem", "position": 2, "name": "Services", "item": SITE + "/services.html"},
+    {"@type": "ListItem", "position": 3, "name": "Snow Removal", "item": url}]}]
+towns = ''.join((f'<li><a href="/service-areas/{bySlug[x]["slug"]}/">{e(x)}</a></li>' if x in bySlug else f'<li>{e(x)}</li>') for x in ALL_TOWNS)
+faq = ''.join(f'<details class="faq-item"><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in SNOW_FAQ)
+page = head('Snow Removal & Plowing in Central CT | Hafele',
+            'Driveway and commercial lot plowing across 15 Central CT towns. Whole-season or per-storm. Request a snow removal estimate before the next storm.',
+            url, ld) + f"""
+<section class="page-head">
+  <div class="wrap page-head-in">
+    <div>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/services.html">Services</a><span aria-hidden="true">/</span><span>Snow Removal</span></nav>
+      <h1 class="page-title"><span class="phr">Snow Removal</span> <span class="phr">&amp; Plowing</span> <span class="phr">in Central CT.</span></h1>
+      <p class="hero-trust town-trust"><span>Licensed &amp; Insured</span><span>BBB Accredited</span><span>5.0 on Google</span></p>
+    </div>
+    <a class="btn btn-gold" href="/?service=snow#book">Request a Snow Estimate</a>
+  </div>
+</section>
+
+<section class="section town">
+  <div class="wrap town-grid">
+    <div class="prose town-prose">
+      <p class="town-intro">When a storm rolls through the Farmington Valley and the Litchfield Hills, Hafele keeps driveways and lots clear, storm after storm. We plow homes and businesses across 15 Central Connecticut towns from our base in Burlington.</p>
+      <figure class="town-figure"><img src="/assets/img/snow-plowing.jpg" alt="Hafele plow truck clearing a snowy driveway"></figure>
+      <h2>What we plow</h2>
+      <h3>Residential driveways</h3>
+      <p>Short and flat, long and winding, or climbing a hillside: driveways of every kind are part of our winter route.</p>
+      <h3>Commercial lots</h3>
+      <p>Parking lots for local businesses, cleared so customers and employees can get in and out safely.</p>
+      <h2>Whole-season or per-storm</h2>
+      <ul>
+        <li><strong>Whole-season contract.</strong> You’re on our route for the winter. When it snows, we come automatically, with no call needed.</li>
+        <li><strong>Per-storm service.</strong> You pay for each plowing. A good fit for short driveways and flexible mornings.</li>
+      </ul>
+      <p>Not sure which fits? Our guide to <a href="/blog/snow-removal-contract-connecticut/">whole-season vs. per-storm contracts</a> walks through it.</p>
+      <h2>Before the first storm</h2>
+      <p>A little prep protects your lawn and gets you plowed out faster all winter. See how to <a href="/blog/prepare-driveway-for-snow-plowing/">get your driveway ready</a>, and which <a href="/blog/ice-melt-concrete-pets/">ice melt is safe for concrete and pets</a>.</p>
+      <h2>Towns we plow</h2>
+      <p>We plow across Hartford and Litchfield counties. Tap your town for local details.</p>
+      <ul class="hub-towns">{towns}</ul>
+    </div>
+    <aside class="town-side">
+      <p class="eyebrow">Choose a plan</p>
+      <ul class="town-svcs">
+        <li><a href="/?service=snow#book"><span class="ts-name">Whole Season</span><span class="ts-desc">On our route all winter. Plowed automatically when it snows.</span></a></li>
+        <li><a href="/?service=snow#book"><span class="ts-name">Per Storm</span><span class="ts-desc">Pay for each plowing, when you need it.</span></a></li>
+      </ul>
+      <p class="town-side-note">Send a few photos of your driveway or lot and we’ll reply within 24 hours.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="section section-rule">
+  <div class="wrap grid12">
+    <div class="faq-intro">
+      <p class="eyebrow">Snow Removal FAQ</p>
+      <h2 class="sec-title">Common Questions.</h2>
+    </div>
+    <div class="faq-list">{faq}</div>
+  </div>
+</section>
+""" + foot('Get on the Route Before the Next Storm.')
+d = os.path.join(REPO, 'snow-removal'); os.makedirs(d, exist_ok=True)
+open(os.path.join(d, 'index.html'), 'w').write(page)
+print('built', len(TOWNS), 'towns + snow removal page')
