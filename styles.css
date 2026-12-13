@@ -643,6 +643,9 @@ html[data-tone="winter"] .hero-shade { background-color: rgba(16, 34, 26, 0.38);
 .hub-towns { list-style: none; margin: 16px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border-top: 1px solid var(--ink); column-gap: var(--gutter); }
 .hub-towns li { padding: 14px 0; border-bottom: 1px solid var(--rule); font-family: var(--display); font-weight: 500; font-size: 18px; }
 .hub-towns a { color: var(--green); text-decoration: none; border-bottom: 1px solid var(--gold); }
+/* the town grid inside article text: drop the article list indent and item spacing */
+.prose .hub-towns { padding-left: 0; }
+.prose .hub-towns li + li { margin-top: 0; }
 @media (max-width: 1000px) { .town-grid { grid-template-columns: minmax(0, 1fr); gap: 48px; } .town-side { position: static; } .hub-towns { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 720px) { .hub-towns { grid-template-columns: repeat(2, minmax(0, 1fr)); } .town-intro { font-size: 19px; } }
 
