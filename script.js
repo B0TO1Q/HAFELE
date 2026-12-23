@@ -129,10 +129,29 @@
   }
   function pick(id) { st.season = seasonFor(id); st.svc = id; st.freq = null; st.step = 1; document.documentElement.setAttribute('data-tone', st.season); }
 
+  // Step 2 checks: a note under each field says what's missing, instead of a silent grey button
+  var touched = {};
+  function digits(v) { var d = String(v || '').replace(/\D/g, ''); return d.length === 11 && d.charAt(0) === '1' ? d.slice(1) : d; }
+  function fieldErr(f) {
+    var v = String(st[f] || '').trim();
+    if (f === 'name') return v ? '' : 'Add your name.';
+    if (f === 'phone') return !v ? 'Add your cell number.' : (digits(v).length === 10 ? '' : 'Enter a 10-digit cell number.');
+    if (f === 'addr') return v.length >= 5 ? '' : 'Add the property address.';
+    return '';
+  }
+  function showErrs() {
+    ['name', 'phone', 'addr'].forEach(function (f) {
+      var inp = root.querySelector('[data-field="' + f + '"]'), out = root.querySelector('#err-' + f);
+      if (!inp || !out) return;
+      var msg = touched[f] ? fieldErr(f) : '';
+      out.textContent = msg;
+      if (msg) inp.setAttribute('aria-invalid', 'true'); else inp.removeAttribute('aria-invalid');
+    });
+  }
   function okNow() {
     var s = svc();
     if (st.step === 1) return !!s && (!s.freq || !!st.freq);
-    if (st.step === 2) return !!(st.name.trim() && st.phone.trim() && st.addr.trim());
+    if (st.step === 2) return !fieldErr('name') && !fieldErr('phone') && !fieldErr('addr');
     return false;
   }
 
@@ -199,9 +218,9 @@
     if (st.step === 2) {
       h += '<p class="summary">' + esc(summary()) + '</p>';
       h += '<div class="fields">' +
-        '<label>Name<input type="text" autocomplete="name" data-field="name" value="' + esc(st.name) + '"></label>' +
-        '<label>Cell<input type="tel" autocomplete="tel" data-field="phone" value="' + esc(st.phone) + '"></label>' +
-        '<label class="full">Property Address<input type="text" autocomplete="street-address" data-field="addr" value="' + esc(st.addr) + '"></label>' +
+        '<label>Name<input type="text" autocomplete="name" data-field="name" aria-describedby="err-name" value="' + esc(st.name) + '"><span class="field-err" id="err-name" aria-live="polite"></span></label>' +
+        '<label>Cell<input type="tel" inputmode="tel" autocomplete="tel" data-field="phone" aria-describedby="err-phone" value="' + esc(st.phone) + '"><span class="field-err" id="err-phone" aria-live="polite"></span></label>' +
+        '<label class="full">Property Address<input type="text" autocomplete="street-address" data-field="addr" aria-describedby="err-addr" value="' + esc(st.addr) + '"><span class="field-err" id="err-addr" aria-live="polite"></span></label>' +
         '<div class="full photo-tip"><span class="photo-tip-h">Photos</span><p>After you tap Send, your text to Hafele opens. Tap <strong>+</strong> and add 2\u20134 photos of your lawn, driveway or the area you need done.</p></div>' +
         '<label class="full">Notes (Optional)<textarea rows="2" data-field="notes" placeholder="Gate code, pets, anything we should know…">' + esc(st.notes) + '</textarea></label>' +
         '</div>';
@@ -210,7 +229,7 @@
     if (st.step !== 3) {
       h += '<div class="actions">' +
         (st.step > 1 ? '<button type="button" class="btn-back" data-act="back">Back</button>' : '') +
-        '<button type="button" class="btn-next" data-act="next"' + (okNow() ? '' : ' disabled') + '>' +
+        '<button type="button" class="btn-next" data-act="next"' + (okNow() || st.step === 2 ? '' : ' disabled') + '>' +
         (st.step === 2 ? 'Send' : 'Continue') + '</button></div>';
     } else {
       var smsHref = 'sms:' + PHONE + '?&body=' + encodeURIComponent(messageBody());
@@ -230,7 +249,7 @@
 
   function refreshNext() {
     var btn = root.querySelector('[data-act="next"]');
-    if (btn) btn.disabled = !okNow();
+    if (btn) btn.disabled = st.step !== 2 && !okNow();
   }
 
   if (!root) return; // quote panel lives on the home page only
@@ -247,6 +266,13 @@
     if (b.dataset.freq) { st.freq = b.dataset.freq; render(); return; }
     var act = b.dataset.act;
     if (act === 'back') { st.step = Math.max(1, st.step - 1); render(); }
+    if (act === 'next' && st.step === 2 && !okNow()) {
+      touched = { name: true, phone: true, addr: true };
+      showErrs();
+      var bad = root.querySelector('[aria-invalid="true"]');
+      if (bad) bad.focus();
+      return;
+    }
     if (act === 'next' && okNow()) {
       if (st.step === 2) {
         st.step = 3;
@@ -270,7 +296,19 @@
     var f = e.target.dataset && e.target.dataset.field;
     if (!f) return;
     st[f] = e.target.value;
+    if (touched[f]) showErrs();
     refreshNext();
+  });
+  // leaving a field: check it, and tidy a valid cell number into (203) 555-0123
+  root.addEventListener('focusout', function (e) {
+    var f = e.target.dataset && e.target.dataset.field;
+    if (!f || f === 'notes') return;
+    if (String(st[f] || '').trim()) touched[f] = true;
+    if (f === 'phone' && !fieldErr('phone')) {
+      var d = digits(st.phone);
+      st.phone = e.target.value = '(' + d.slice(0, 3) + ') ' + d.slice(3, 6) + '-' + d.slice(6);
+    }
+    showErrs();
   });
 
   // Services: one card per service, each with its own job photo as proof

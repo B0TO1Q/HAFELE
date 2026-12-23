@@ -96,6 +96,9 @@ h1, h2, h3, p { margin: 0; }
 .fields .full { grid-column: 1 / -1; }
 .fields input, .fields textarea { padding: 12px; font-size: 16px; letter-spacing: 0; text-transform: none; font-weight: 400; border: 1px solid rgba(255,255,255,0.6); border-radius: 2px; background: rgba(14,26,18,0.42); color: #fff; }
 .fields textarea { resize: vertical; }
+.field-err { font-size: 13px; font-weight: 500; letter-spacing: 0; text-transform: none; color: #FFD9A0; }
+.field-err:empty { display: none; }
+.fields input[aria-invalid="true"] { border-color: #FFB36B; box-shadow: 0 0 0 1px #FFB36B; }
 .glass ::placeholder { color: rgba(255,255,255,0.7); }
 .glass input:focus, .glass textarea:focus, .glass button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
 .summary { font-size: 15px; font-weight: 600; }
