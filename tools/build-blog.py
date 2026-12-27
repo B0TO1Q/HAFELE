@@ -11,7 +11,7 @@ DATE = '2026-11-26'
 POSTS = [
 dict(
  slug='gutter-guards-avon-ct', tag='Gutter & Exterior Care', svc='gutter', date='2026-12-27',
- img='gutter-guards-avon.jpg', alt='New gutter guard running along the roof edge of a ranch home in Avon, CT',
+ img='gutter-guards-avon-2.jpg', alt='New gutter guard running along the roof edge of a ranch home in Avon, CT',
  title='Gutter Guards for a Pine-Shaded Home in Avon, CT',
  seo='Gutter Guard Installation in Avon, CT | Hafele',
  desc='A ranch home in Avon kept clogging under a canopy of pines. Here’s how we cleaned the gutters and installed low-profile gutter guards in one visit.',
@@ -26,7 +26,7 @@ Tall pines hang right over this roof. Every season the gutters filled with pine 
 
 We cleaned out every run of gutter first, so nothing would be trapped under the new guards. Then we installed gutter guards along the full roof line.
 
-<div class="post-pair"><img src="/assets/img/gutter-guards-avon-valley.jpg" alt="Gutter guard installed where two roof lines meet above a walkway"><img src="/assets/img/gutter-guards-avon-install.jpg" alt="Gutter guard being installed from a ladder at the roof edge"></div>
+<div class="post-pair"><img src="/assets/img/gutter-guards-avon-valley-2.jpg" alt="Gutter guard installed where two roof lines meet above a walkway"><img src="/assets/img/gutter-guards-avon-install-2.jpg" alt="Gutter guard being installed from a ladder at the roof edge"></div>
 
 The guards are low-profile, so they sit neatly on the existing gutters and are hard to spot from the yard. Water still flows straight through, while needles and leaves stay on top and blow or wash off.
 
