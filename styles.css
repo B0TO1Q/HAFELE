@@ -588,12 +588,18 @@ html[data-tone="winter"] .hero-shade { background-color: rgba(16, 34, 26, 0.38);
 .post > .wrap { max-width: 960px; }
 .post-figure { margin: 48px 0 0; aspect-ratio: 16 / 9; overflow: hidden; background: var(--paper-2); }
 .post-figure img { width: 100%; height: 100%; object-fit: cover; }
+.post-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 28px 0; }
+.post-pair img { width: 100%; aspect-ratio: 3 / 4; height: auto; object-fit: cover; background: var(--paper-2); }
+@media (max-width: 480px) { .post-pair { gap: 8px; } }
 
 .prose { max-width: 680px; margin: 48px auto 0; padding-bottom: var(--sp-section); font-size: 18px; line-height: 1.7; color: var(--ink); }
 .prose > * + * { margin-top: 1.1em; }
 .prose h2 { margin-top: 2em; font-family: var(--display); font-weight: 600; font-size: 28px; line-height: 1.2; letter-spacing: -0.015em; color: var(--green); }
 .prose h2 + * { margin-top: 0.7em; }
 .prose a { color: var(--green); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+/* buttons inside article text keep their own colors (the link rule above was hiding the post's estimate button) */
+.prose a.btn { text-decoration: none; }
+.prose a.btn-solid { color: var(--paper); }
 .prose strong { font-weight: 600; color: var(--green); }
 .prose ul, .prose ol { padding-left: 1.3em; }
 .prose li + li { margin-top: 0.45em; }

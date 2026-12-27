@@ -10,6 +10,45 @@ DATE = '2026-11-26'
 
 POSTS = [
 dict(
+ slug='gutter-guards-avon-ct', tag='Gutter & Exterior Care', svc='gutter', date='2026-12-27',
+ img='gutter-guards-avon.jpg', alt='New gutter guard running along the roof edge of a ranch home in Avon, CT',
+ title='Gutter Guards for a Pine-Shaded Home in Avon, CT',
+ seo='Gutter Guard Installation in Avon, CT | Hafele',
+ desc='A ranch home in Avon kept clogging under a canopy of pines. Here’s how we cleaned the gutters and installed low-profile gutter guards in one visit.',
+ body='''
+On December 15 we were in [Avon](/service-areas/avon-ct/) on a rainy day, cleaning gutters and installing gutter guards on a ranch-style home.
+
+## The problem: a canopy of pines
+
+Tall pines hang right over this roof. Every season the gutters filled with pine needles, sap, acorns and leaves, and the homeowner was cleaning them out again and again. Clogged gutters overflow, and in a Connecticut winter that water freezes along the roof edge and on the walkway below.
+
+## The fix: clean first, then guard
+
+We cleaned out every run of gutter first, so nothing would be trapped under the new guards. Then we installed gutter guards along the full roof line.
+
+<div class="post-pair"><img src="/assets/img/gutter-guards-avon-valley.jpg" alt="Gutter guard installed where two roof lines meet above a walkway"><img src="/assets/img/gutter-guards-avon-install.jpg" alt="Gutter guard being installed from a ladder at the roof edge"></div>
+
+The guards are low-profile, so they sit neatly on the existing gutters and are hard to spot from the yard. Water still flows straight through, while needles and leaves stay on top and blow or wash off.
+
+## The result
+
+Less buildup, fewer clogs, and one less thing for the homeowner to climb a ladder for. In their words, a very happy homeowner.
+
+## Is your home a good fit for gutter guards?
+
+Guards are worth a look if:
+
+- **Trees hang over your roof,** especially pines that drop needles all year.
+- **You clean your gutters more than once or twice a year** and they still clog.
+- **Water spills over the edge** in heavy rain, or ice builds up along the roof line in winter.
+
+Guards don't make gutters maintenance-free, but they cut down on how often they need attention.
+
+## Get your gutters ready for winter
+
+If your gutters need cleaning, keep clogging, or you're thinking about gutter guards, Hafele can help. We clean gutters and install gutter guards across 15 towns in Hartford and Litchfield counties. See our [gutter and exterior care](/services.html#gutters), or send us a few photos of your roof line for an estimate.
+'''),
+dict(
  slug='prepare-driveway-for-snow-plowing', tag='Snow Removal', svc='snow', date='2026-12-04',
  img='snow-plowing.jpg', alt='Plow truck clearing a snowy residential driveway',
  title='How to Get Your Driveway Ready Before the First Big Storm',

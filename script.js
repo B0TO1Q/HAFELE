@@ -79,7 +79,7 @@
   var EMAIL = 'hafelelandscapingllc@gmail.com';
 
   // media: a real Hafele job photo/video, or null for the logo panel (until photos are added)
-  /* WEBP-SIZES */ var WEBP = {"backyard-hillside":[480,800,1200],"backyard-mower":[480,600],"country-lot":[480,600],"estate-circle-drive":[480,600],"estate-curved-stripes":[480,600],"fall-cleanup":[480,800,1200],"fenced-lot":[480,600],"gutters":[480,800,1200],"hero":[800,1200,1400,1800],"hillside-colonial":[480,600],"hydroseeding":[480,800,1200],"side-yard-hydrangea":[480,600],"sign":[480,800,1200],"snow-plowing":[480,800,1200],"work-01":[480,800,1200],"work-02":[480,800,1200],"work-04":[480,800,1200],"work-05":[480,800,1200],"work-06":[480,800,1200],"work-07":[480,800,1200]}; /* /WEBP-SIZES */
+  /* WEBP-SIZES */ var WEBP = {"backyard-hillside":[480,800,1200],"backyard-mower":[480,600],"country-lot":[480,600],"estate-circle-drive":[480,600],"estate-curved-stripes":[480,600],"fall-cleanup":[480,800,1200],"fenced-lot":[480,600],"gutter-guards-avon":[480,800,1200],"gutter-guards-avon-install":[480,600],"gutter-guards-avon-valley":[480,800,1200],"gutters":[480,800,1200],"hero":[800,1200,1400,1800],"hillside-colonial":[480,600],"hydroseeding":[480,800,1200],"side-yard-hydrangea":[480,600],"sign":[480,800,1200],"snow-plowing":[480,800,1200],"work-01":[480,800,1200],"work-02":[480,800,1200],"work-04":[480,800,1200],"work-05":[480,800,1200],"work-06":[480,800,1200],"work-07":[480,800,1200]}; /* /WEBP-SIZES */
   var SVCS = [
     { id: 'mow', label: 'Lawn & Turf Care', ask: 'I need my lawn mowed', freq: ['One-Time', 'Weekly', 'Every 2 Weeks'],
       media: { img: 'assets/img/estate-curved-stripes.jpg', alt: 'Curved mowing stripes across the front lawn of a large gray home' } },
@@ -87,7 +87,7 @@
       media: { img: 'assets/img/work-05.jpg', alt: 'Cape-style home with trimmed shrubs and a freshly mowed lawn' } },
     { id: 'seed', label: 'Lawn Renovation', ask: 'I need seeding / hydroseeding',
       media: { img: 'assets/img/hydroseeding.jpg', alt: 'Fresh green hydroseed mulch spread over a lawn' } },
-    { id: 'gutter', label: 'Gutter & Exterior Care', ask: 'I need my gutters or siding cleaned',
+    { id: 'gutter', label: 'Gutter & Exterior Care', ask: 'I need gutter cleaning, gutter guards or siding cleaned',
       media: { img: 'assets/img/gutters.jpg', alt: 'Leaf blower clearing a gutter along the roof edge' } },
     { id: 'snow', label: 'Snow Removal', ask: 'I need snow plowing', freq: ['Whole Season', 'Per Storm'],
       media: { img: 'assets/img/snow-plowing.jpg', alt: 'Hafele plow truck clearing a snowy driveway' } },
